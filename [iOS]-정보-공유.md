@@ -1,3 +1,21 @@
+## App Architecture
+
+[Clean Architecture는 모바일 개발을 어떻게 도와주는가? - (1) 경계선: 계층 나누기](https://medium.com/@justfaceit/clean-architecture는-모바일-개발을-어떻게-도와주는가-1-경계선-계층을-정의해준다-b77496744616)
+> ↪️ 참고로 이거 2편은 아직 나오지 않은 것 같아요...
+
+[Clean Architecture - MVVM 예제 (영화 검색 앱)](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM)
+
+[위의 예제를 간략하게 설명한 Zedd 님 블로그 글](https://zeddios.tistory.com/1065)
+
+[위의 예제를 좀 더 자세히 설명한 eunjin 님 블로그 글](https://eunjin3786.tistory.com/207)
+
+[Repository 패턴이란?](https://eunjin3786.tistory.com/198)
+
+
+
+
+<br>
+
 
 ## Storage
 ### Core Data
@@ -13,6 +31,9 @@
 
 
 [공식 문서 - 사용 방법](https://docs.mongodb.com/realm/sdk/ios/)
+
+
+<br>
 
 
 ## iOS App Sandbox
