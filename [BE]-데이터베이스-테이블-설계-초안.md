@@ -1,3 +1,4 @@
+```
 dish: [{
       "detail_hash": "HDF73", #detail_hash가 dish 테이블의 PK
       "image": string,	
@@ -58,6 +59,6 @@ dish_delivery: [
           "delivery_pk": 1
          }
 
-
+```
 menu_id => 메뉴는 섹션구분자 (메인=1, 국=2, 반찬=3)
 select  from where menu_id like '1'
