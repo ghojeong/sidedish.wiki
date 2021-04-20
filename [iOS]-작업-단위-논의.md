@@ -7,12 +7,12 @@
 
 `#View` `#ViewController`
 
-- [ ] Table View or Collection View 생성
-- [ ] 반찬 Custom Cell 생성
-  - [ ] 설명 레이블 wrap 가능하도록 구현
-- [ ] Section Header Custom Cell 생성
+- [x] Table View or Collection View 생성
+- [x] 반찬 Custom Cell 생성
+  - [x] 설명 레이블 wrap 가능하도록 구현
+- [x] Section Header Custom Cell 생성
   - [ ] 각 Header 타이틀 적용
-- [ ] 모든 아이폰 사이즈에 대응하도록 Auto-Layout 적용
+- [x] 모든 아이폰 사이즈에 대응하도록 Auto-Layout 적용
 
 <br>
 
@@ -23,7 +23,7 @@
 - [ ] 메인 화면과 네비게이션으로 연결
 - [ ] 반찬 이미지 Scroll View (페이징 방식)
 - [ ] 상세 페이지 Scroll View (세로 스크롤)
-  - [ ] ❓ 기본 정보 영역: 개별 View로 구현
+  - [ ] 기본 정보 영역: 개별 View로 구현
   - [ ] 이미지 영역: content size에 따라 늘어나도록 구현
 - [ ] 모든 아이폰 사이즈에 대응하도록 Auto-Layout 적용
 
@@ -51,7 +51,7 @@
 
 `#Storage` 
 
-- [ ] Core Data or Realm or SQLite? 생성
+- [ ] Core Data 생성
 - [ ] CRUD 메소드 구현
 
 <br>
