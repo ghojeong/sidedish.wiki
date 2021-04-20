@@ -2,6 +2,7 @@
 
 [마스터 디테일 어플리케이션 샘플 코드](https://github.com/godrm/MasterDetail-CoreData-Sample)
 
+[애플 공식 문서](https://developer.apple.com/documentation/coredata/)
 
 
 ### Realm
