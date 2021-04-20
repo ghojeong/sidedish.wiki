@@ -1,5 +1,7 @@
 ## App Architecture
 
+[Clean Architecture 창시자(?) 엉클밥 아조씨 글의 번역본](https://blog.coderifleman.com/2017/12/18/the-clean-architecture/)
+
 [Clean Architecture는 모바일 개발을 어떻게 도와주는가? - (1) 경계선: 계층 나누기](https://medium.com/@justfaceit/clean-architecture는-모바일-개발을-어떻게-도와주는가-1-경계선-계층을-정의해준다-b77496744616)
 > ↪️ 참고로 이거 2편은 아직 나오지 않은 것 같아요...
 
