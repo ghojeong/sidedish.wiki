@@ -20,12 +20,12 @@
 
 `#View` `#ViewController`
 
-- [ ] 메인 화면과 네비게이션으로 연결
-- [ ] 반찬 이미지 Scroll View (페이징 방식)
-- [ ] 상세 페이지 Scroll View (세로 스크롤)
-  - [ ] 기본 정보 영역: 개별 View로 구현
-  - [ ] 이미지 영역: content size에 따라 늘어나도록 구현
-- [ ] 모든 아이폰 사이즈에 대응하도록 Auto-Layout 적용
+- [x] 메인 화면과 네비게이션으로 연결
+- [x] 반찬 이미지 Scroll View (페이징 방식)
+- [x] 상세 페이지 Scroll View (세로 스크롤)
+  - [x] 기본 정보 영역: 개별 View로 구현
+  - [x] 이미지 영역: content size에 따라 늘어나도록 구현
+- [x] 모든 아이폰 사이즈에 대응하도록 Auto-Layout 적용
 
 <br>
 
@@ -42,8 +42,8 @@
 
 `#Entity` 
 
-- [ ] 반찬 & 반찬 목록 모델 설계 및 구현
-- [ ] Codable 하도록 구현
+- [x] 반찬 & 반찬 목록 모델 설계 및 구현
+- [x] Codable 하도록 구현
 
 <br>
 
