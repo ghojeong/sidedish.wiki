@@ -60,13 +60,13 @@
 
 `#Network` 
 
-- [ ] ❓❓❓ 로그인 이후 사용자 정보 저장/담당하는 객체 생성
-- [ ] 서버에서 JSON 데이터 받아오는 객체 생성
-  - [ ] Section 별로 GET할 수 있도록 구현
+- [x] Network Model 구현
+- [x] ViewModel binding
+
 
 <br>
 
-### ❓ Repository 구축
+### Repository 구축
 
 `#Repository` 
 
